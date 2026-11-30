@@ -2,27 +2,27 @@
 class DoppelRuntime < Formula
   desc "Run a Doppelwerk review runner in Docker"
   homepage "https://github.com/summationai/doppel-runtime"
-  version "0.2.1"
+  version "0.2.2"
 
   on_macos do
     on_arm do
       url "https://github.com/summationai/doppel-runtime/releases/download/v#{version}/doppel-runtime_darwin_arm64"
-      sha256 "99389e0727be630799a20399ff3c38e6588d3756397b48102bd2f57013bb434b"
+      sha256 "c2920fcd766cf3a4fd9afe34606bcbe4fb228b80d55e82bcf0b923d5694acc16"
     end
     on_intel do
       url "https://github.com/summationai/doppel-runtime/releases/download/v#{version}/doppel-runtime_darwin_amd64"
-      sha256 "123fac5748917dbf997a3559c845983ec1cbffb4f4de03afd25117583a416848"
+      sha256 "98c41efdef2880c49f5f430367a61a6a513d27257cff7edebddf433f1ea0d512"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/summationai/doppel-runtime/releases/download/v#{version}/doppel-runtime_linux_arm64"
-      sha256 "60ba19ee5d1f05f38d455d8c96fef0d1766373b9f545efa2ce0722653f793809"
+      sha256 "9f7360c14fa0b423e4fc8f638c7bcfccf1202beb4cc4f8efcf28c00b37b71aab"
     end
     on_intel do
       url "https://github.com/summationai/doppel-runtime/releases/download/v#{version}/doppel-runtime_linux_amd64"
-      sha256 "4e64c48c2557c23b8731a46d486de5030af1caf74d1caecb97792b676f1ebf23"
+      sha256 "1a07f233b26573eb6cac10afc67179ffbae9a6d6a477b5bdd9f16b93c4ccedbc"
     end
   end
 
